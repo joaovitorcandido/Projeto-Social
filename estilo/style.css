@@ -10,6 +10,7 @@ body {
   width: 100vw;
   background: black url(../imagens/fundo-madeira.jpg) top center no-repeat fixed;
   background-size: cover;
+  overflow-y: hidden;
 }
 
 main {
